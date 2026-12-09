@@ -1,0 +1,11 @@
+/* Brand: the Thar and Beyond logo in the top bar and footer */
+nav a.brand{display:flex;flex-direction:row;flex-wrap:nowrap;align-items:center;gap:10px;line-height:1;white-space:nowrap}
+nav a.brand img{display:block;flex:none;width:60px;height:60px;object-fit:contain;border-radius:50%;box-shadow:0 3px 10px rgba(75,41,37,.28);transition:transform .25s}
+nav a.brand .brand-name{font:1.55rem/1 'Yatra One',serif;letter-spacing:-.01em}
+nav a.brand:hover img{transform:rotate(-4deg) scale(1.05)}
+nav a.brand:focus-visible{outline:3px solid #2f7d6d;outline-offset:4px;border-radius:12px}
+@media(max-width:760px){nav a.brand{gap:8px}nav a.brand img{width:46px;height:46px}nav a.brand .brand-name{font-size:1.15rem}}
+@media(max-width:400px){nav a.brand .brand-name{font-size:1rem}}
+footer{text-align:center}
+footer .foot-logo{display:inline-block;width:72px;height:72px;margin-bottom:8px;border-radius:50%}
+@media(prefers-reduced-motion:reduce){nav a.brand img{transition:none}}
